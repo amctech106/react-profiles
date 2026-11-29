@@ -38,27 +38,23 @@ function App() {
           <div className="cards">
             <div className="namesChr"> {student.name.slice(0, 2)}</div>
             <p>
-              <div className="fullName">
-              {student.name }
-              </div>
+              <div className="fullName">{student.name}</div>
+              <span></span> {student.course}
               <hr />
-              <span className="keys">Course:</span> {student.course}
             </p>
-            <p>
-              {" "}
-              <span className="keys">Age:</span> {student.age}
-            </p>
-            <p>
-              {" "}
-              <span className="keys">City:</span> {student.city}
-            </p>
+            <div className="details">
+              <p className="para">
+                <span className="keys">Age:</span> {student.age}
+              </p>
+              <p className="para">
+                <span className="keys">City:</span> {student.city}
+              </p>
+            </div>
           </div>
         ))}
       </div>
-      </div>
-    
-  )
-  
+    </div>
+  );
 }
 
 export default App;

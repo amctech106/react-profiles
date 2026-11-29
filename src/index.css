@@ -4,14 +4,33 @@ body{
   font-family: Arial, Helvetica, sans-serif;
 }
 
+.heading{
+  text-align: center;
+  color: #3730AA;
+  font-weight: 900;
+  font-size: xx-large;
+  margin-top: 20px;
+  text-transform: uppercase;
+}
+.container{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 50%;
+  height: 50vh;
+  border: 2px solid #EEE3B0;
+
+
+}
 
 .main{
   display: flex;
- width: 8%;
-  height: 10%;
-  height: auto;
+ width: 100%;
+  height: 100vh;
   text-align: center;
-  justify-content: center;
+  justify-content: space-around;
+  gap: 15px;
 }
 
 .namesChr{
@@ -19,23 +38,79 @@ body{
   flex-direction: row;
   flex-wrap: wrap;
   justify-content: center;
-  align-items: center;
-  
+  padding: 50px 50px;
   border-radius: 50%;
   background-color: #EEE3B0;
   text-align: center;
   text-transform:uppercase;
-  color: #3730AA;
+  color: #ffff;
   font-weight: 900;
   font-size: x-large;
   
 }
 
+.namesChr:nth-child(1) {
+  background-color: #e74c3c;
+}
+
+.namesChr:nth-child(2) {
+  background-color: #3498db;
+}
+
+.namesChr:nth-child(3) {
+  background-color: #2ecc71;
+}
+
+.namesChr:nth-child(4) {
+  background-color: #9b59b6;
+}
+
+.namesChr:nth-child(5) {
+  background-color: #f39c12;
+}
+
+
 
 .fullName{
   margin: 30px 10px;
+  font-size: xx-large;
+  font-weight: 900;
 }
 
 hr{
-  width: 95%;
+  width: 100%;
+}
+
+.cards{
+  display: flex;
+  flex-direction: column;
+ flex-wrap:wrap;
+  align-items: center;
+  justify-content: center;
+  width: 50%;
+  height: 50vh;
+  border: 2px solid #c5c3c3;;
+  box-shadow: 0px 0px 10px #c5c3c3;
+  border-radius: 10px;
+  margin: 50px 15px ;
+}
+
+.details{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.para{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin: 5px 50px;
+
+  
+}
+
+span.keys{
+  font-weight: 900;
+  margin-right: 250px;
 }
