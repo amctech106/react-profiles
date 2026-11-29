@@ -1,0 +1,41 @@
+body{
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.main{
+  display: flex;
+ width: 8%;
+  height: 10%;
+  height: auto;
+  text-align: center;
+  justify-content: center;
+}
+
+.namesChr{
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  
+  border-radius: 50%;
+  background-color: #EEE3B0;
+  text-align: center;
+  text-transform:uppercase;
+  color: #3730AA;
+  font-weight: 900;
+  font-size: x-large;
+  
+}
+
+
+.fullName{
+  margin: 30px 10px;
+}
+
+hr{
+  width: 95%;
+}
