@@ -31,28 +31,25 @@ const students = [
 
 function App() {
   return (
-    <div>
-      <h1 className="heading"> Student Directory</h1>
-      <div className="main">
-        {students.map((student) => (
-          <div className="cards">
-            <div className="namesChr"> {student.name.slice(0, 2)}</div>
-            <p>
-              <div className="fullName">{student.name}</div>
-              <span></span> {student.course}
-              <hr />
-            </p>
-            <div className="details">
-              <p className="para">
-                <span className="keys">Age:</span> {student.age}
-              </p>
-              <p className="para">
-                <span className="keys">City:</span> {student.city}
-              </p>
-            </div>
+    <div className="cards-wrapper">
+      {students.map((item) => (
+        <div className="cards" key={item.id}>
+          <div className="namesChr">{item.name.slice(0, 2)}</div>
+          <div className="info">
+            <div className="fullName">{item.name}</div>
+            <div className="course">{item.course}</div>
+            <hr />
           </div>
-        ))}
-      </div>
+          <div className="details">
+            <p className="para">
+              <span className="keys">Age:</span> {item.age}
+            </p>
+            <p className="para">
+              <span className="keys">City:</span> {item.city}
+            </p>
+          </div>
+        </div>
+      ))}
     </div>
   );
 }

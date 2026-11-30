@@ -1,117 +1,177 @@
-body{
+body {
   margin: 0;
   padding: 0;
   font-family: Arial, Helvetica, sans-serif;
 }
 
-.heading{
+.heading {
   text-align: center;
-  color: #3730AA;
+  color: #3730aa;
   font-weight: 900;
   font-size: xx-large;
   margin-top: 20px;
   text-transform: uppercase;
 }
-.container{
+.container {
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   width: 50%;
   height: 50vh;
-  border: 2px solid #EEE3B0;
-
-
+  border: 2px solid #eee3b0;
 }
 
-.main{
+.main {
   display: flex;
- width: 100%;
+  width: 100%;
   height: 100vh;
   text-align: center;
   justify-content: space-around;
   gap: 15px;
 }
 
-.namesChr{
+.namesChr {
   display: flex;
-  flex-direction: row;
-  flex-wrap: wrap;
+  align-items: center;
   justify-content: center;
-  padding: 50px 50px;
+  width: 100px;
+  height: 100px;
+  flex-shrink: 0;
   border-radius: 50%;
-  background-color: #EEE3B0;
-  text-align: center;
-  text-transform:uppercase;
-  color: #ffff;
+  background-color: #eee3b0;
+  text-transform: uppercase;
+  color: #fff;
   font-weight: 900;
   font-size: x-large;
-  
 }
 
-.namesChr:nth-child(1) {
-  background-color: #e74c3c;
-}
-
-.namesChr:nth-child(2) {
-  background-color: #3498db;
-}
-
-.namesChr:nth-child(3) {
-  background-color: #2ecc71;
-}
-
-.namesChr:nth-child(4) {
-  background-color: #9b59b6;
-}
-
-.namesChr:nth-child(5) {
-  background-color: #f39c12;
-}
-
-
-
-.fullName{
+.fullName {
   margin: 30px 10px;
   font-size: xx-large;
   font-weight: 900;
 }
 
-hr{
-  width: 100%;
-  
+.cards-wrapper {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  padding: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
 }
 
-.cards{
+.cards {
   display: flex;
   flex-direction: column;
- flex-wrap:wrap;
   align-items: center;
   justify-content: center;
-  width: 50%;
-  height: 50vh;
-  border: 2px solid #c5c3c3;;
+  min-height: 40vh;
+  padding: 20px 10px;
+  border: 2px solid #c5c3c3;
   box-shadow: 0px 0px 10px #c5c3c3;
   border-radius: 10px;
-  margin: 50px 15px ;
+  margin: 0;
 }
 
-.details{
+.cards:nth-child(5n + 1) 
+.namesChr {
+  background-color: #e74c3c;
+}
+.cards:nth-child(5n + 2) 
+.namesChr {
+  background-color: #3498db;
+}
+.cards:nth-child(5n + 3) 
+.namesChr {
+  background-color: #2ecc71;
+}
+.cards:nth-child(5n + 4) 
+.namesChr {
+  background-color: #9b59b6;
+}
+
+
+.info {
+  width: 100%;
+  text-align: center;
+}
+
+.course {
+  text-align: center;
+}
+
+hr {
+  width: 90%;
+}
+.details {
+  width: 100%;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
 }
 
-.para{
+.para {
   display: flex;
-  flex-direction: row;
   justify-content: space-between;
   margin: 5px 50px;
-
-  
 }
 
-span.keys{
+span.keys {
   font-weight: 900;
-  margin-right: 250px;
+}
+
+/* ریسپانسو سی ایس ایس یہاں سے ہے  */
+
+@media (max-width: 992px) {
+  .cards-wrapper {
+    max-width: 700px;
+    gap: 15px;
+    padding: 15px;
+  }
+
+  .cards {
+    height: auto;
+    min-height: 40vh;
+    padding: 20px 10px;
+  }
+
+  .para {
+    margin: 5px 30px;
+  }
+}
+
+@media (max-width: 600px) {
+  .heading {
+    font-size: x-large;
+  }
+
+  .cards-wrapper {
+    grid-template-columns: 1fr;
+    padding: 10px;
+    gap: 15px;
+  }
+
+  .cards {
+    height: auto;
+    padding: 20px 10px;
+  }
+
+  .namesChr {
+    padding: 35px;
+    font-size: large;
+  }
+
+  .fullName {
+    margin: 15px 10px;
+    font-size: x-large;
+    text-align: center;
+  }
+
+  .details {
+    width: 100%;
+  }
+
+  .para {
+    margin: 5px 20px;
+  }
 }
